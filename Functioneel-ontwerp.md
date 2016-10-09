@@ -14,11 +14,16 @@ Er moeten twee spellen worden gemaakt voor tijdens het koorweekend.
 ## Spel 1
 Dit wordt het avondspel voor de vrijdagavond.
 
+Over de streep lopen. We maken verschillende schermen met strepen. Het is per scherm de bedoeling om van punt a naar punt b over de streep te lopen. Er kunnen gevolgen zijn als je van de streep afwijkt. Als je bij punt b bent aangekomen dan krijg je een nieuwe scherm met een nieuwe streep.
+
 ## Spel 2
-Dit wordt het spel voor zaterdag overdag. De idee is om een barcodescanner te implementeren zodat barcodes op verschillende plaatsen kunnen worden opgehangen en aanwijzingen kunnen worden gekregen door de barcode te scannen.
+Dit wordt het spel voor zaterdag overdag. De idee is om een barcodescanner te implementeren.  Afbeelding. tekst. barcode, vraag antwoord punten ander sgeen punten evt. extra opdrachten met barcode. enz. zodat barcodes op verschillende plaatsen kunnen worden opgehangen en aanwijzingen kunnen worden gekregen door de barcode te scannen.
+
+
 
 **Benodigdheden:**
 * Barcodescanner
+* GUI voor beantwoorden vragen.
 
 **Beschikbare techniek op het koorweekend:**
 * WiFi met internet (gratis)
