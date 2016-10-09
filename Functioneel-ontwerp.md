@@ -12,9 +12,13 @@ We scheiden het project in 2 delen. Het eerste deel is een koor-app die we ook n
 Er moeten twee spellen worden gemaakt voor tijdens het koorweekend.
 
 ## Spel 1
+Dit wordt het avondspel voor de vrijdagavond.
 
 ## Spel 2
+Dit wordt het spel voor zaterdag overdag. De idee is om een barcodescanner te implementeren zodat barcodes op verschillende plaatsen kunnen worden opgehangen en aanwijzingen kunnen worden gekregen door de barcode te scannen.
 
+**Benodigdheden:**
+* Barcodescanner
 
 **Beschikbare techniek op het koorweekend:**
 * WiFi met internet (gratis)
