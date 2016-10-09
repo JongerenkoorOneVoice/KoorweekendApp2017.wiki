@@ -5,3 +5,4 @@
 * Webservice verbinding?
 * Deployen naar Android en Apple zonder developer accounts?
 * Push notificaties via Azure?
+* Kunnen we problemen met Android versies verwachten?
