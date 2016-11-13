@@ -8,6 +8,7 @@ Beide platforms:
 
 Android:
 - Splashscreen
+- Menu pagina
 
 iOS:
 - Logo homepage
