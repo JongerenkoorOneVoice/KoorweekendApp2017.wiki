@@ -5,6 +5,7 @@ Beide platforms:
 - Alleen bestuursleden authenticatie
 - Google play store
 - Splashscreen logo
+- Kleding
 
 Android:
 - Splashscreen
