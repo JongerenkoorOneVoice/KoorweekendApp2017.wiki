@@ -11,6 +11,7 @@ Beide platforms:
 Android:
 - Splashscreen
 - Menu pagina
+- Tekst ouderen android versies
 
 iOS:
 - Logo homepage
