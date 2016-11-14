@@ -7,6 +7,7 @@ Beide platforms:
 - Splashscreen logo
 - Kleding pagina
 - Fix crash bij reload van bijv repetoire zonder internet
+- Nieuws pagina
 
 Android:
 - Splashscreen
