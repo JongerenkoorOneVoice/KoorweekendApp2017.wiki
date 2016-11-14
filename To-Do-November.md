@@ -1,11 +1,12 @@
 Beide platforms:
-- Login
+- Login (Pagina)
 - Homepage
 - Foto pagina
 - Alleen bestuursleden authenticatie
 - Google play store
 - Splashscreen logo
-- Kleding
+- Kleding pagina
+- Fix crash bij reload van bijv repetoire zonder internet
 
 Android:
 - Splashscreen
