@@ -8,6 +8,7 @@ Beide platforms:
 - Kleding pagina
 - Fix crash bij reload van bijv repetoire zonder internet
 - Nieuws pagina
+- Koorweekend spellen gesloten??
 
 Android:
 - Splashscreen
