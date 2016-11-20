@@ -1,5 +1,5 @@
 Beide platforms:
-- Login (Pagina)
+| Login (Pagina)
 - Homepage
 - Foto pagina
 - Alleen bestuursleden authenticatie
