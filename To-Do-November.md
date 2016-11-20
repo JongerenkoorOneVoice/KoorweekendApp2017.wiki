@@ -1,4 +1,5 @@
 Beide platforms:
+
 | Login (Pagina)
 - Homepage
 - Foto pagina
@@ -12,7 +13,7 @@ Beide platforms:
 
 Android:
 - Splashscreen
-- Menu pagina
+| Menu pagina
 - Tekst ouderen android versies
 
 iOS:
