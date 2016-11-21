@@ -1,6 +1,6 @@
 Beide platforms:
 
-| Login (Pagina)
+- Login (Pagina) v
 - Homepage
 - Foto pagina
 - Alleen bestuursleden authenticatie
@@ -13,7 +13,7 @@ Beide platforms:
 
 Android:
 - Splashscreen
-| Menu pagina
+- Menu pagina v
 - Tekst ouderen android versies
 
 iOS:
