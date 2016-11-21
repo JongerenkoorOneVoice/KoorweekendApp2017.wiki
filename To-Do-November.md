@@ -13,6 +13,7 @@ Beide platforms:
 
 Android:
 - Splashscreen
+- Status bar transparant (ipv 1 kleur)
 - Menu pagina v
 - Tekst ouderen android versies
 
