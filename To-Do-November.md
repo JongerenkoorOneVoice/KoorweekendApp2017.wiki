@@ -18,4 +18,4 @@ Android:
 - Tekst ouderen android versies
 
 iOS:
-- Logo homepage
+- Logo homepage v
