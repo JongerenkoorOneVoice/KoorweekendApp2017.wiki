@@ -1,0 +1,4 @@
+- Locatie voor vragen bepalen (longitude/lattitude)
+- Bepalen welke opdracht waar wordt gedaan.
+- Foto's van locaties maken
+- Evt. foto's voor vragen maken
