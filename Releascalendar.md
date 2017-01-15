@@ -32,6 +32,8 @@ Versie 8.0
     - Spel 1 zichtbaar op vrijdagavond van koorweekend
     - Spel 2 zichtbaar op zaterdagochtend van koorweekend
 
+Versie 9.0
+Bugfixes
 
 Backlog
 * Filter werkend maken voor liedjes
