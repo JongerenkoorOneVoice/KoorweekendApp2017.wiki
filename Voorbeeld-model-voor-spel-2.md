@@ -1,4 +1,5 @@
-```$result = array(
+```
+$result = array(
     new Game2Assignment(
         1, //id
         new AssignmentSettings( // settings
