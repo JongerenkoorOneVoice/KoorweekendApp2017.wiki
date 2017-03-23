@@ -1,4 +1,4 @@
-``$result = array(
+`$result = array(
 	new Game2Assignment(
 		1, //id
 		new AssignmentSettings( // settings
@@ -32,4 +32,4 @@
 				true// isMultipleChoice
 		)	
 	) // <- De tekst hierboven is 1 opdracht. Hier een comma zetten en dan kan je verder met new Game2Assignment.
-);
+);`
