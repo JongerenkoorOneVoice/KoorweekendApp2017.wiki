@@ -7,14 +7,14 @@ $result = array(
             10,      //maxScore
             1,       //consecutionIndex
             true,    //isBonus
-            'test 1' //description
+            "test 1" //description
         ),
         new AssignmentResult( // result
             8,      //resultScore
             1500    //resultTime
         ),
         new Game2Location( // location
-            'Location A', // name
+            "Location A", // name
             new Position(
                 4.577211, // longitude
                 51.897791 // lattitude
@@ -24,12 +24,13 @@ $result = array(
             "", // code
         ),
         new Game2Question( //question
-            'Question 1', // question
-            'Answer 1', // answer
+            "ImageName", // image
+            "Question 1", // question
+            "Answer 1", // answer
             array( // multipleChoiceAnswers
-                'Answer 1',
-                'Answer 2',
-                'Answer 3'
+                "Answer 1",
+                "Answer 2",
+                "Answer 3"
             ),
             false, //  isOpenQuestion,
             true// isMultipleChoice
