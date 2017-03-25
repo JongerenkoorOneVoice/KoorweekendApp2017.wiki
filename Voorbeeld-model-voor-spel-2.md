@@ -16,10 +16,12 @@ $result = array(
         new Game2Location( // location
             'Location A', // name
             new Position(
-            4.577211, // longitude
-            51.897791 // lattitude
-        ),
-        "" // description
+                4.577211, // longitude
+                51.897791 // lattitude
+            ),
+            "", // description
+            "", // image
+            "", // code
         ),
         new Game2Question( //question
             'Question 1', // question
